@@ -1,216 +1,48 @@
-<!-- Top Gradient Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+# Abderrahim Bouzid
 
-<h1 align="center">
-  Hi 👋, I'm Abderrahim Bouzid
-</h1>
+**AI Engineer | LLMs, RAG & AI Agents | Python**
 
-<h3 align="center">
-  Full Stack Developer • AI Automation Engineer • DevOps Enthusiast • Content Creator
-</h3>
+Casablanca, Morocco. Open to on-site or hybrid roles in Casablanca and Rabat, and to fully remote roles.
 
-<p align="center">
-  Building AI-powered applications, automating workflows, and deploying scalable open-source solutions.
-</p>
+I build AI systems and take them to production: RAG pipelines, AI agents, voice assistants, and self-hosted LLMs. I have 2+ years of experience with clients in Morocco and the US, and a Master's in Big Data & IoT (ENSAM Casablanca).
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abderrahimbouzid&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/abderrahim-bouzid/) · [Email](mailto:business.developer01@gmail.com)
 
-<!-- Snake Animation -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake" />
-</p>
+## Experience
 
----
+| Period | Role | What I worked on |
+| --- | --- | --- |
+| Jun 2026 – present | AI Agents Engineer, Kardia Conseil | Agents that automate payroll processing; data migration and sync with Claude and MCP |
+| Mar – Jun 2026 | AI Software Developer, NormDesk.Ai | Conversational agents with LangGraph and VoIP; Python, Celery, Vue.js |
+| Aug 2025 – Feb 2026 | AI & Automation Engineer, KingCaller (US, remote) | Voice AI agents handling 1,000+ calls per month; 90% fewer missed calls |
+| Aug 2024 – Jul 2025 | AI & Automation Engineer, Thython | n8n workflows (+30% operational efficiency on average); no-code chatbot SaaS |
 
-# 👨‍💻 About Me
+## Selected projects
 
-- 🚀 Full Stack Developer passionate about building modern web applications
-- 🤖 AI Automation Engineer specialized in AI Agents & Workflow Automation
-- 🐳 DevOps enthusiast with experience in Docker, VPS & Self-Hosting
-- 🌐 Experienced in deploying and managing open-source applications
-- 📱 Building AI SaaS, internal tools, and business automation systems
-- 🎬 Tech Content Creator reaching 700K+ Instagram & 100K+ TikTok followers
-- 🎓 Master's Degree in Big Data & IoT
+Most of my professional code belongs to clients and is private. In short:
 
----
+- **LLM fine-tuning and self-hosting:** Qwen 3B and 7B, fine-tuned and served on an on-premise GPU server
+- **Public tenders platform:** document extraction and RAG to draft proposals, with 60% less preparation time (Python, Supabase, n8n)
+- **Customer-support chatbot:** LLM and vector database, with 50% fewer support tickets and 25% more leads
+- **Call-centre AI:** call handling connected to an insurance CRM (Python, Celery, Vue.js, VoIP)
+- **Video analytics:** real-time hotel surveillance pipeline with NVIDIA DeepStream
+- **[AISetApp](https://aisetapp.com):** AI governance platform (Python, Celery, Vue.js)
 
-# ⚡ Tech Stack
+## Public code
 
-### 💻 Languages
+- [MERN-Blog](https://github.com/abderrahimbouzid/MERN-Blog): React, Express and MongoDB app with JWT and Google sign-in
+- [RNN](https://github.com/abderrahimbouzid/RNN): sentiment analysis with a recurrent neural network (Keras)
+- [Twenty Newsgroups](https://github.com/abderrahimbouzid/Twenty-Newsgroups-Analyse-interpr-tation): text classification with scikit-learn
+- [Face detection](https://github.com/abderrahimbouzid/face-detecting-using-opencv): OpenCV notebook
 
-<p>
-<img src="https://skillicons.dev/icons?i=javascript,typescript,java,nodejs" />
-</p>
+## Skills
 
-### 🎨 Frontend
+- **LLMs and agents:** RAG, embeddings, vector databases, LangChain, LangGraph, MCP, OpenAI and Anthropic APIs, Retell
+- **Languages and web:** Python, JavaScript, TypeScript, Node.js, React, Vue.js
+- **Data and back end:** PostgreSQL, Supabase, Celery, REST APIs
+- **Automation and DevOps:** n8n, Docker, Portainer, CI/CD, Git
+- **Computer vision:** NVIDIA DeepStream, OpenCV
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-</p>
+**Languages:** Arabic (native), French (fluent), English (professional)
 
-### 🔧 Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=express,nodejs,postgres,mysql" />
-</p>
-
-### ☁️ DevOps & Infrastructure
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,nginx,vscode" />
-</p>
-
-### 🤖 AI & Automation
-
-- AI Agents
-- OpenAI API
-- n8n
-- Dify
-- Airtable
-- NocoDB
-- Ollama
-- Qdrant
-- REST APIs
-- Chatbots
-- Workflow Automation
-- RAG Applications
-
----
-
-# 🚀 What I Build
-
-✅ AI SaaS Applications
-
-✅ AI Agents & Chatbots
-
-✅ Full Stack Web Applications
-
-✅ Workflow Automation
-
-✅ Open Source Self-Hosted Platforms
-
-✅ Docker & VPS Deployments
-
-✅ Internal Business Tools
-
-✅ REST APIs
-
-✅ Marketing Automation Systems
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abderrahimbouzid&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahimbouzid&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abderrahimbouzid&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abderrahimbouzid&theme=tokyonight&no-frame=true&column=4"/>
-
-</p>
-
----
-
-# 🛠️ Daily Tools
-
-| Category | Tools |
-|------------|------------------------------------------------|
-| Frontend | React, Next.js, Tailwind CSS |
-| Backend | Express.js, Node.js, Java |
-| AI | OpenAI, Dify, AI Agents |
-| Automation | n8n, Airtable, NocoDB |
-| Infrastructure | Docker, Linux, VPS, Nginx |
-| Databases | PostgreSQL, MySQL, Qdrant |
-
----
-
-# 🎥 Content Creation
-
-I create educational content about:
-
-- 🤖 Artificial Intelligence
-- 🌍 Useful Websites
-- ⚡ Productivity Tools
-- 💻 Software Development
-- 🚀 Automation
-- 📱 Mobile Apps
-
-Helping hundreds of thousands of people discover new technologies every day.
-
----
-
-# 💼 Services
-
-- 💻 Full Stack Development
-- 🤖 AI Integration
-- 🔄 Workflow Automation
-- 🐳 Docker & VPS Deployment
-- ⚙️ Open Source Self-Hosting
-- 💬 AI Chatbots
-- 🔗 API Development
-- 📈 Technical Consulting
-
----
-
-# 🌱 Currently Learning
-
-- Multi-Agent AI Systems
-- Advanced LLM Workflows
-- Mobile App Development
-- AI Product Engineering
-- Scalable Cloud Infrastructure
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="mailto:business.developer01@gmail.com">
-<img src="https://img.shields.io/badge/Business_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="mailto:support@developer0101.com">
-<img src="https://img.shields.io/badge/Support_Email-1DA1F2?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/abderrahim-bouzid-860408199/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/developer0101/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.tiktok.com/@developer0101" target="_blank">
-<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### 🚀 Building AI Products • Automating Businesses • Creating Scalable Solutions
-
-*"Code, Automate, Create, Repeat."*
-
-</div>
-
-<!-- Bottom Gradient Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+I also share tech content as [@developer0101](https://www.instagram.com/developer0101/), with 700K+ followers on Instagram and 100K+ on TikTok.
