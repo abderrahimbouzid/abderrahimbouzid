@@ -33,7 +33,6 @@ Most of my professional code belongs to clients and is private. In short:
 - [MERN-Blog](https://github.com/abderrahimbouzid/MERN-Blog): React, Express and MongoDB app with JWT and Google sign-in
 - [RNN](https://github.com/abderrahimbouzid/RNN): sentiment analysis with a recurrent neural network (Keras)
 - [Twenty Newsgroups](https://github.com/abderrahimbouzid/Twenty-Newsgroups-Analyse-interpr-tation): text classification with scikit-learn
-- [Face detection](https://github.com/abderrahimbouzid/face-detecting-using-opencv): OpenCV notebook
 
 ## Skills
 
