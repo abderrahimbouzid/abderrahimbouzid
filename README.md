@@ -2,17 +2,17 @@
 
 **AI Engineer | LLMs, RAG & AI Agents | Python**
 
-Casablanca, Morocco. Open to on-site or hybrid roles in Casablanca and Rabat, and to fully remote roles.
+Casablanca, Morocco. Open to on-site or hybrid roles in Casablanca and Rabat, to fully remote roles, and to relocation abroad.
 
 I build AI systems and take them to production: RAG pipelines, AI agents, voice assistants, and self-hosted LLMs. I have 2+ years of experience with clients in Morocco and the US, and a Master's in Big Data & IoT (ENSAM Casablanca).
 
-[LinkedIn](https://www.linkedin.com/in/abderrahim-bouzid/) · [Email](mailto:business.developer01@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abderrahim-bouzid/) · [Email](mailto:abderrahimbouzid410@gmail.com)
 
 ## Experience
 
 | Period | Role | What I worked on |
 | --- | --- | --- |
-| Jun 2026 – present | AI Agents Engineer, Kardia Conseil | Agents that automate payroll processing; data migration and sync with Claude and MCP |
+| Jun – Dec 2026 | AI Agents Engineer, Kardia Conseil | Agents that automate payroll processing; data migration and sync with Claude and MCP |
 | Mar – Jun 2026 | AI Software Developer, NormDesk.Ai | Conversational agents with LangGraph and VoIP; Python, Celery, Vue.js |
 | Aug 2025 – Feb 2026 | AI & Automation Engineer, KingCaller (US, remote) | Voice AI agents handling 1,000+ calls per month; 90% fewer missed calls |
 | Aug 2024 – Jul 2025 | AI & Automation Engineer, Thython | n8n workflows (+30% operational efficiency on average); no-code chatbot SaaS |
